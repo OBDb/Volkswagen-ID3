@@ -38,6 +38,11 @@ test_cases:
 - expected_values:
     ID3_OBC_T_A: 30
   response: |-
+    7AE1008621DDA460352
+    7AE210443CCCCCCCCCC
+- expected_values:
+    ID3_OBC_T_A: 30
+  response: |-
     7AE1008621DDA8E0352
     7AE21043BCCCCCCCCCC
 - expected_values:
