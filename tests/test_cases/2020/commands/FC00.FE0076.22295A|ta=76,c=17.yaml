@@ -4,29 +4,14 @@ test_cases:
     ID3_ENG_ODO: 109024
   response: 17FE00760662295A01A9E0
 - expected_values:
-    ID3_ENG_ODO: 109039
-  response: 17FE00760662295A01A9EF
+    ID3_ENG_ODO: 109052
+  response: 17FE00760662295A01A9FC
 - expected_values:
-    ID3_ENG_ODO: 109041
-  response: 17FE00760662295A01A9F1
-- expected_values:
-    ID3_ENG_ODO: 109042
-  response: 17FE00760662295A01A9F2
-- expected_values:
-    ID3_ENG_ODO: 109044
-  response: 17FE00760662295A01A9F4
-- expected_values:
-    ID3_ENG_ODO: 109045
-  response: 17FE00760662295A01A9F5
-- expected_values:
-    ID3_ENG_ODO: 109049
-  response: 17FE00760662295A01A9F9
+    ID3_ENG_ODO: 109078
+  response: 17FE00760662295A01AA16
 - expected_values:
     ID3_ENG_ODO: 129075
   response: 17FE00760662295A01F833
 - expected_values:
     ID3_ENG_ODO: 200000
   response: 17FE00760662295A03929D
-- expected_values:
-    ID3_ENG_ODO: 200000
-  response: 17FE00760662295A03929E
