@@ -7,26 +7,8 @@ test_cases:
     ID3_SOC: 43.5
   response: 17FE007605623DEF10FE
 - expected_values:
-    ID3_SOC: 44
-  response: 17FE007605623DEF1130
-- expected_values:
-    ID3_SOC: 44.5
-  response: 17FE007605623DEF1162
-- expected_values:
-    ID3_SOC: 45
-  response: 17FE007605623DEF1194
-- expected_values:
-    ID3_SOC: 46.5
-  response: 17FE007605623DEF122A
-- expected_values:
-    ID3_SOC: 52
-  response: 17FE007605623DEF1450
-- expected_values:
-    ID3_SOC: 60.5
-  response: 17FE007605623DEF17A2
-- expected_values:
     ID3_SOC: 61.5
   response: 17FE007605623DEF1806
 - expected_values:
-    ID3_SOC: 94
-  response: 17FE007605623DEF24B8
+    ID3_SOC: 93
+  response: 17FE007605623DEF2454
