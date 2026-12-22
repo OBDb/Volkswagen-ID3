@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     ID3_SOC: 61.5
   response: 17FE007605623DEF1806
+- expected_values:
+    ID3_SOC: 94
+  response: 17FE007605623DEF24B8
