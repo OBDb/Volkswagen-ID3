@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ID3_VSS: 121
   response: 17FE007B0462F40D79
+- expected_values:
+    ID3_VSS: null
+  response: 17FE007B0462F40DFF
