@@ -4,5 +4,8 @@ test_cases:
     ID3_HVBAT_CELL_V_026: 3.621
   response: 17FE007B05621E590A3D
 - expected_values:
-    ID3_HVBAT_CELL_V_026: 3.724
-  response: 17FE007B05621E590AA4
+    ID3_HVBAT_CELL_V_026: 4.07
+  response: 17FE007B05621E590BFE
+- expected_values:
+    ID3_HVBAT_CELL_V_026: 4.075
+  response: 17FE007B05621E590C03
