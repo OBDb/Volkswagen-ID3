@@ -31,10 +31,10 @@ test_cases:
     77A100A622AB6006000
     77A21600000F0AAAAAA
 - expected_values:
-    ID3_RANGE: 243
+    ID3_RANGE: 240
   response: |-
-    77A100A622AB600F300
-    77A21F3000094AAAAAA
+    77A100A622AB600F000
+    77A21F0000016AAAAAA
 - expected_values:
     ID3_RANGE: 255
   response: |-

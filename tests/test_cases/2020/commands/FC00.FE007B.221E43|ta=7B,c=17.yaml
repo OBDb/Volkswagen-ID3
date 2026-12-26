@@ -1,11 +1,14 @@
 command_id: FC00.FE007B.221E43|ta=7B,c=17
 test_cases:
 - expected_values:
-    ID3_HVBAT_CELL_V_004: 3.621
-  response: 17FE007B05621E430A3D
+    ID3_HVBAT_CELL_V_004: 3.606
+  response: 17FE007B05621E430A2E
+- expected_values:
+    ID3_HVBAT_CELL_V_004: 3.816
+  response: 17FE007B05621E430B00
 - expected_values:
     ID3_HVBAT_CELL_V_004: 4.071
   response: 17FE007B05621E430BFF
 - expected_values:
-    ID3_HVBAT_CELL_V_004: 4.078
-  response: 17FE007B05621E430C06
+    ID3_HVBAT_CELL_V_004: 4.073
+  response: 17FE007B05621E430C01
