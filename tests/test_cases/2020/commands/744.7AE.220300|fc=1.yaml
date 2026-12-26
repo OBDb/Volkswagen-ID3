@@ -1,0 +1,7 @@
+# Synthetic decoder checks only. The model year selects the ID.3 signal set.
+command_id: 744.7AE.220300|fc=1
+test_cases:
+- expected_values:
+    ID3_DC_INLET_T_1: -5
+    ID3_DC_INLET_T_2: 20.1
+  response: 7AE0762030001F402EF

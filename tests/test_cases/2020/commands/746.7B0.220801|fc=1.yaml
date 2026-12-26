@@ -1,0 +1,8 @@
+# Synthetic decoder checks only. The model year selects the ID.3 signal set.
+command_id: 746.7B0.220801|fc=1
+test_cases:
+- expected_values:
+    ID3_HVAC_HEATER_I: 2.25
+  response: |
+    7B0100962080109AA00
+    7B021000000

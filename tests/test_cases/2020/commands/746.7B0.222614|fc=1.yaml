@@ -1,0 +1,6 @@
+# Synthetic decoder checks only. The model year selects the ID.3 signal set.
+command_id: 746.7B0.222614|fc=1
+test_cases:
+- expected_values:
+    ID3_HVAC_SOLAR_L_IDX: 110
+  response: 7B0046226140B

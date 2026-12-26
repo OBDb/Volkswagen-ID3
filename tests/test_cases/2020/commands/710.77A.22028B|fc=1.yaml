@@ -1,0 +1,12 @@
+# Synthetic decoder checks only. The model year selects the ID.3 signal set.
+command_id: 710.77A.22028B|fc=1
+test_cases:
+- expected_values:
+    ID3_LV_SYS_I: -1
+  response: 77A0762028B002DC2D8
+- expected_values:
+    ID3_LV_SYS_I: 0
+  response: 77A0762028B002DC6C0
+- expected_values:
+    ID3_LV_SYS_I: 1
+  response: 77A0762028B002DCAA8

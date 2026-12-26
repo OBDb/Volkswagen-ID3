@@ -1,0 +1,6 @@
+# Synthetic decoder checks only. The model year selects the ID.3 signal set.
+command_id: 746.7B0.222758|fc=1
+test_cases:
+- expected_values:
+    ID3_HVAC_BLOWER_SPEED_IDX: 220
+  response: 7B0046227580B
