@@ -150,7 +150,7 @@
 { "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "0800"}, "freq": 1, "dbgfilter": { "years": [2022, 2024], "from": 2026 },
   "signals": [
     {"id": "ID3_AC_COMPRESSOR_PWR_ACT", "path": "Climate", "fmt": {"bix": 40, "len": 16, "max": 65535,           "nullmax": 65535, "unit": "watts" }, "name": "A/C compressor power, actual"},
-    {"id": "ID3_AC_CMPR_I",             "path": "Climate", "fmt": {"bix": 56, "len": 8,  "max": 127.5, "nullmax": 127, "div": 2, "unit": "amps"  }, "name": "A/C compressor current"}
+    {"id": "ID3_AC_CMPR_I",             "path": "Climate", "fmt": {"bix": 56, "len": 8,  "max": 127.5, "div": 2, "nullmax": 127,   "unit": "amps"  }, "name": "A/C compressor current"}
   ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "0801"}, "freq": 5,
   "signals": [
