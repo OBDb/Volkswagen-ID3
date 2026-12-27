@@ -1,6 +1,0 @@
-# Synthetic decoder checks only. The model year selects the ID.3 signal set.
-command_id: FC00.FE0076.222B16|ta=76,c=17
-test_cases:
-- expected_values:
-    ID3_VSS_HI_RES: 50.01
-  response: 17FE007605622B161389

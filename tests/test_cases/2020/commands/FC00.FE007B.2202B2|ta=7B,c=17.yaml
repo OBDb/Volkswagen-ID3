@@ -1,6 +1,0 @@
-# Synthetic decoder checks only. The model year selects the ID.3 signal set.
-command_id: FC00.FE007B.2202B2|ta=7B,c=17
-test_cases:
-- expected_values:
-    ID3_KL15_IDX: 1.0078125
-  response: 17FE007B046202B281

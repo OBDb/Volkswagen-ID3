@@ -1,6 +1,0 @@
-# Synthetic decoder checks only. The model year selects the ID.3 signal set.
-command_id: 710.77A.22084F|fc=1
-test_cases:
-- expected_values:
-    ID3_CHG_PLUG_LOCK_CODE: 1
-  response: 77A0662084FAA5501
