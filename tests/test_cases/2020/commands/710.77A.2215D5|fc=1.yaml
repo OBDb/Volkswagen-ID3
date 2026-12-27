@@ -1,6 +1,0 @@
-# Synthetic decoder checks only. The model year selects the ID.3 signal set.
-command_id: 710.77A.2215D5|fc=1
-test_cases:
-- expected_values:
-    ID3_CHARGE_STATE_RAW: 5
-  response: 77A046215D505

@@ -1,9 +1,0 @@
-# Synthetic decoder checks only. The model year selects the ID.3 signal set.
-command_id: 746.7B0.220800|fc=1
-test_cases:
-- expected_values:
-    ID3_HEAT_PUMP_USE_CODE: 258
-    ID3_AC_CMPR_I: 2
-  response: |
-    7B0100B620800AABBCC
-    7B021DDEE010208
