@@ -378,7 +378,7 @@
   "signals": [
     {"id": "ID3_SOC_DISP", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 20.4, "div": 46, "add": -6.4, "unit": "percent" }, "name": "State of charge, display", "suggestedMetric": "stateOfCharge"}
   ]},
-{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "02B2"}, "freq": 5,
+{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "02B2"}, "freq": 5, "dbgfilter": { "from": 2021 },
   "signals": [
     {"id": "ID3_KL15_IDX", "path": "Electrical", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Terminal 15 state, raw code"}
   ]},
@@ -1061,7 +1061,7 @@
   "signals": [
     {"id": "ID3_ELDRIVE_MOTOR_RAD_SEC", "path": "Movement", "fmt": { "len": 32, "max": 1000, "unit": "scalar" }, "name": "Electric drive motor speed, radians per second"}
   ]},
-{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "4219"}, "freq": 5,
+{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "4219"}, "freq": 5, "dbgfilter": { "from": 2021 },
   "signals": [
     {"id": "ID3_HVBAT_STATE_CODE", "path": "Battery", "fmt": { "len": 8, "max": 254, "min": -1, "add": -1, "unit": "scalar" }, "name": "HV battery state code"}
   ]},

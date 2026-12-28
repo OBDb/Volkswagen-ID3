@@ -1,5 +1,14 @@
 command_id: 710.77A.22028B|fc=1
 test_cases:
 - expected_values:
-    ID3_LV_SYS_I: 32.025
-  response: 77A0762028B002E43D9
+    ID3_LV_SYS_I: 17.869
+  response: 77A0762028B002E0C8D
+- expected_values:
+    ID3_LV_SYS_I: 21.828
+  response: 77A0762028B002E1C04
+- expected_values:
+    ID3_LV_SYS_I: 24.893
+  response: 77A0762028B002E27FD
+- expected_values:
+    ID3_LV_SYS_I: 32.989
+  response: 77A0762028B002E479D

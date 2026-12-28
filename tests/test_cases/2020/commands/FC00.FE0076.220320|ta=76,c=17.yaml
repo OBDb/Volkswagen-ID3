@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ID3_PARK_BRAKE_RAW: 0
   response: 17FE00760462032000
+- expected_values:
+    ID3_PARK_BRAKE_RAW: 1
+  response: 17FE00760462032001
