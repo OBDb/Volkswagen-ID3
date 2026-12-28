@@ -1,0 +1,5 @@
+command_id: FC00.FE007B.224219|ta=7B,c=17
+test_cases:
+- expected_values:
+    ID3_HVBAT_STATE_CODE: 1
+  response: 17FE007B0462421902
