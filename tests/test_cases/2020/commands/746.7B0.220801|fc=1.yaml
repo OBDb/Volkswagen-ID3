@@ -1,0 +1,7 @@
+command_id: 746.7B0.220801|fc=1
+test_cases:
+- expected_values:
+    ID3_HVAC_HEATER_I: 1.5
+  response: |-
+    7B0100B62080106DC00
+    7B02100A1680000AAAA

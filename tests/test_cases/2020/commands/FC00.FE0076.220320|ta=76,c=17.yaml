@@ -1,0 +1,5 @@
+command_id: FC00.FE0076.220320|ta=76,c=17
+test_cases:
+- expected_values:
+    ID3_PARK_BRAKE_RAW: 0
+  response: 17FE00760462032000

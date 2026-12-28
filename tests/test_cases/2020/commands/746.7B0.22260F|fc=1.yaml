@@ -1,0 +1,5 @@
+command_id: 746.7B0.22260F|fc=1
+test_cases:
+- expected_values:
+    ID3_HVAC_LOWER_LEFT_T: 37
+  response: 7B00462260F9A

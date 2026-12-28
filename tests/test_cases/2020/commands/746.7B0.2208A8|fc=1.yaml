@@ -1,0 +1,5 @@
+command_id: 746.7B0.2208A8|fc=1
+test_cases:
+- expected_values:
+    ID3_AC_REFRIG_T: 8.7
+  response: 7B0056208A801E7
