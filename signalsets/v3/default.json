@@ -342,6 +342,10 @@
   "signals": [
     {"id": "ID3_COOLANT_CIRC_PUMP_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "unit": "percent" }, "name": "Coolant circulation pump duty"}
   ]},
+{ "hdr": "FC00", "rax": "FE0076", "pri": "17", "tst": "76", "dbg": true, "cmd": {"22": "294D"}, "freq": 30,
+  "signals": [
+    {"id": "ID3_22294D_RAW", "path": "ECU", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Raw reply 22294D, bytes 1–2"}
+  ]},
 { "hdr": "FC00", "rax": "FE0076", "pri": "17", "tst": "76", "cmd": {"22": "295A"}, "freq": 1, "dbgfilter": { "years": [2022], "from": 2024 },
   "signals": [
     {"id": "ID3_ENG_ODO", "path": "Trips", "fmt": { "len": 24, "max": 200000, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
