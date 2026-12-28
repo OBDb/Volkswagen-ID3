@@ -4,11 +4,11 @@
   "signals": [
     {"id": "ID3_HTR_NOZZLE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Washer nozzle heater active"}
   ]},
-{ "hdr": "710", "rax": "77A", "fcm1": true, "dbg": true, "cmd": {"22": "028B"}, "freq": 1,
+{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "028B"}, "freq": 1, "dbgfilter": { "from": 2021 },
   "signals": [
-    {"id": "ID3_LV_SYS_I", "path": "Battery", "fmt": { "len": 32, "max": 4291967.2949999999, "min": -3000, "div": 1000, "add": -3000, "unit": "amps" }, "name": "Low-voltage system current"}
+    {"id": "ID3_LV_SYS_I", "path": "Battery", "fmt": { "len": 32, "max": 4291967.295, "min": -3000, "div": 1000, "add": -3000, "unit": "amps" }, "name": "Low-voltage system current"}
   ]},
-{ "hdr": "710", "rax": "77A", "fcm1": true, "dbg": true, "cmd": {"22": "084F"}, "freq": 5,
+{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "084F"}, "freq": 5, "dbgfilter": { "from": 2021 },
   "signals": [
     {"id": "ID3_CHG_PLUG_LOCK_CODE", "path": "Battery", "fmt": {"bix": 16, "len": 8, "max": 255, "unit": "scalar" }, "name": "Charge plug lock code"}
   ]},
@@ -25,7 +25,7 @@
     {"id": "ID3_NV_ENERGY_REQUIREMENT",          "path": "Battery", "fmt": {"bix": 32, "len": 8,  "max": 12.75,   "mul": 50, "div": 1000, "unit": "kilowattHours" }, "name": "Non-vehicle energy requirement"},
     {"id": "ID3_HV_EM_HVBAT_ENERGY_INFORMATION", "path": "Battery", "fmt": {"bix": 40, "len": 16, "max": 3276.75, "mul": 50, "div": 1000, "unit": "kilowattHours" }, "name": "Electric motor battery energy"}
   ]},
-{ "hdr": "710", "rax": "77A", "fcm1": true, "dbg": true, "cmd": {"22": "15D5"}, "freq": 5,
+{ "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "15D5"}, "freq": 5, "dbgfilter": { "from": 2021 },
   "signals": [
     {"id": "ID3_CHARGE_STATE_RAW", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Charging state, raw code"}
   ]},
@@ -95,12 +95,12 @@
   "signals": [
     {"id": "ID3_STEER_WHEEL_ANGLE", "path": "Tires", "fmt": { "len": 16, "max": 780, "min": -750, "div": 8, "add": -750, "unit": "degrees" }, "name": "Steering wheel angle"}
   ]},
-{ "hdr": "744", "rax": "7AE", "fcm1": true, "dbg": true, "cmd": {"22": "0300"}, "freq": 5,
+{ "hdr": "744", "rax": "7AE", "fcm1": true, "cmd": {"22": "0300"}, "freq": 5, "dbgfilter": { "from": 2021 },
   "signals": [
     {"id": "ID3_DC_INLET_T_1", "path": "Battery", "fmt": {           "len": 16, "max": 6498.5, "min": -55, "div": 10, "add": -55, "unit": "celsius" }, "name": "DC inlet temperature, sensor 1"},
     {"id": "ID3_DC_INLET_T_2", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 6498.5, "min": -55, "div": 10, "add": -55, "unit": "celsius" }, "name": "DC inlet temperature, sensor 2"}
   ]},
-{ "hdr": "744", "rax": "7AE", "fcm1": true, "dbg": true, "cmd": {"22": "080F"}, "freq": 5,
+{ "hdr": "744", "rax": "7AE", "fcm1": true, "cmd": {"22": "080F"}, "freq": 5, "dbgfilter": { "from": 2021 },
   "signals": [
     {"id": "ID3_CONVERTER_T_1", "path": "Battery", "fmt": { "len": 16, "max": 3276.8, "min": -3276.7, "div": 10, "add": -3276.7, "unit": "celsius" }, "name": "Converter temperature, sensor 1"}
   ]},
@@ -142,7 +142,7 @@
   "signals": [
     {"id": "ID3_OBC_T_A", "path": "Battery", "fmt": {"bix": 8, "len": 16, "max": 6498.5, "min": -55, "div": 10, "add": -55, "unit": "celsius" }, "name": "Temperature sensor, socket a"}
   ]},
-{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "0301"}, "freq": 5,
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "0301"}, "freq": 5, "dbgfilter": { "from": 2021 },
   "signals": [
     {"id": "ID3_AC_REFRIG_P_1", "path": "Climate", "fmt": {           "len": 16, "max": 3276.75,             "div": 20,             "unit": "bars"    }, "name": "Refrigerant pressure, sensor 1"},
     {"id": "ID3_AC_REFRIG_T_1", "path": "Climate", "fmt": {"bix": 16, "len": 16, "max": 6513.5,  "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Refrigerant temperature, sensor 1"}
@@ -152,11 +152,11 @@
     {"id": "ID3_AC_COMPRESSOR_PWR_ACT", "path": "Climate", "fmt": {"bix": 40, "len": 16, "max": 65535,           "nullmax": 65535, "unit": "watts" }, "name": "A/C compressor power, actual"},
     {"id": "ID3_AC_CMPR_I",             "path": "Climate", "fmt": {"bix": 56, "len": 8,  "max": 127.5, "div": 2, "nullmax": 127,   "unit": "amps"  }, "name": "A/C compressor current"}
   ]},
-{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "0801"}, "freq": 5,
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "0801"}, "freq": 5, "dbgfilter": { "from": 2021 },
   "signals": [
     {"id": "ID3_HVAC_HEATER_I", "path": "Climate", "fmt": { "len": 8, "max": 63.75, "div": 4, "unit": "amps" }, "name": "Cabin heater current"}
   ]},
-{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "08A8"}, "freq": 5,
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "08A8"}, "freq": 5, "dbgfilter": { "from": 2021 },
   "signals": [
     {"id": "ID3_AC_REFRIG_T", "path": "Climate", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Refrigerant temperature"}
   ]},
@@ -197,11 +197,11 @@
   "signals": [
     {"id": "ID3_FRONT_RIGHT_DEFL_T", "path": "Engine", "fmt": { "len": 8, "max": 84.915, "mul": 0.333, "unit": "celsius" }, "name": "Temperature, front right deflector"}
   ]},
-{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "260F"}, "freq": 5,
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "260F"}, "freq": 5, "dbgfilter": { "from": 2021 },
   "signals": [
     {"id": "ID3_HVAC_LOWER_LEFT_T", "path": "Climate", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Lower left vent temperature"}
   ]},
-{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "2610"}, "freq": 5,
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "2610"}, "freq": 5, "dbgfilter": { "from": 2021 },
   "signals": [
     {"id": "ID3_HVAC_LOWER_RIGHT_T", "path": "Climate", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Lower right vent temperature"}
   ]},
@@ -217,7 +217,7 @@
   "signals": [
     {"id": "ID3_HVAC_IAT", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "celsius" }, "name": "Temperature, interior"}
   ]},
-{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "2614"}, "freq": 5,
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "2614"}, "freq": 5, "dbgfilter": { "from": 2021 },
   "signals": [
     {"id": "ID3_HVAC_SOLAR_L_IDX", "path": "Climate", "fmt": { "len": 8, "max": 2550, "mul": 10, "unit": "scalar" }, "name": "Solar load index, left"}
   ]},
@@ -250,7 +250,7 @@
   "signals": [
     {"id": "ID3_REAR_DEFL_T", "path": "Engine", "fmt": { "len": 8, "max": 84.915, "mul": 0.333, "unit": "celsius" }, "name": "Temperature, rear deflector"}
   ]},
-{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "265C"}, "freq": 5,
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "265C"}, "freq": 5, "dbgfilter": { "from": 2021 },
   "signals": [
     {"id": "ID3_HVAC_BLOWER_I", "path": "Climate", "fmt": { "len": 8, "max": 63.75, "div": 4, "unit": "amps" }, "name": "Blower current"}
   ]},
@@ -258,7 +258,7 @@
   "signals": [
     {"id": "ID3_AIR_POLUTION", "path": "Climate", "fmt": { "len": 8, "max": 12.7, "min": -12.7, "div": 10, "sign": true, "unit": "scalar" }, "name": "Air pollution level", "description": "0 means clean air."}
   ]},
-{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "2758"}, "freq": 5,
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "cmd": {"22": "2758"}, "freq": 5, "dbgfilter": { "from": 2021 },
   "signals": [
     {"id": "ID3_HVAC_BLOWER_SPEED_IDX", "path": "Climate", "fmt": { "len": 8, "max": 5100, "mul": 20, "unit": "scalar" }, "name": "Fresh air blower speed index"}
   ]},
@@ -293,7 +293,7 @@
     {"id": "ID3_GPS_SATS_VISIBLE", "path": "GPS", "fmt": {          "len": 8, "max": 255, "unit": "scalar" }, "name": "Satellites, visible"},
     {"id": "ID3_GPS_SATS_TRACKED", "path": "GPS", "fmt": {"bix": 8, "len": 8, "max": 255, "unit": "scalar" }, "name": "Satellites, tracked"}
   ]},
-{ "hdr": "FC00", "rax": "FE0076", "pri": "17", "tst": "76", "dbg": true, "cmd": {"22": "0320"}, "freq": 5,
+{ "hdr": "FC00", "rax": "FE0076", "pri": "17", "tst": "76", "cmd": {"22": "0320"}, "freq": 5, "dbgfilter": { "from": 2021 },
   "signals": [
     {"id": "ID3_PARK_BRAKE_RAW", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Parking brake state, raw code"}
   ]},
@@ -350,7 +350,7 @@
   "signals": [
     {"id": "ID3_MOTOR_TRQ_REQ", "path": "Drivetrain", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "newtonMeters" }, "name": "Motor torque requested"}
   ]},
-{ "hdr": "FC00", "rax": "FE0076", "pri": "17", "tst": "76", "dbg": true, "cmd": {"22": "2B16"}, "freq": 0.25,
+{ "hdr": "FC00", "rax": "FE0076", "pri": "17", "tst": "76", "cmd": {"22": "2B16"}, "freq": 0.25, "dbgfilter": { "from": 2021 },
   "signals": [
     {"id": "ID3_VSS_HI_RES", "path": "Movement", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed, high resolution", "suggestedMetric": "speed"}
   ]},
@@ -515,11 +515,11 @@
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "fcm1": true, "dbg": true, "cmd": {"22": "1E3D"}, "freq": 1,
   "signals": [
-    {"id": "ID3_HVBAT_I_DC", "path": "Battery", "fmt": { "len": 32, "max": 42948172.950000003, "min": -1500, "div": 100, "add": -1500, "unit": "amps" }, "name": "Battery current, DC"}
+    {"id": "ID3_HVBAT_I_DC", "path": "Battery", "fmt": { "len": 32, "max": 42948172.95, "min": -1500, "div": 100, "add": -1500, "unit": "amps" }, "name": "Battery current, DC"}
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1E3E"}, "freq": 1, "dbgfilter": { "years": [2022], "from": 2024 },
   "signals": [
-    {"id": "ID3_HVBAT_I_DC_2", "path": "Battery", "fmt": { "len": 32, "max": 42948172.950000003, "min": -1500, "div": 100, "add": -1500, "unit": "amps" }, "name": "Battery current, DC, second reading"}
+    {"id": "ID3_HVBAT_I_DC_2", "path": "Battery", "fmt": { "len": 32, "max": 42948172.95, "min": -1500, "div": 100, "add": -1500, "unit": "amps" }, "name": "Battery current, DC, second reading"}
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1E40"}, "freq": 1, "dbgfilter": { "years": [2022], "from": 2024 },
   "signals": [
@@ -1129,7 +1129,7 @@
   ]},
 { "hdr": "FC00", "rax": "FE00B9", "pri": "17", "tst": "B9", "cmd": {"22": "465D"}, "freq": 1, "dbgfilter": { "years": [2021, 2022], "from": 2024 },
   "signals": [
-    {"id": "ID3_DC_DC_V", "path": "Battery", "fmt": { "len": 16, "max": 127.998046875, "div": 512, "unit": "volts" }, "name": "DC-DC voltage"}
+    {"id": "ID3_DC_DC_V", "path": "Battery", "fmt": { "len": 16, "max": 127.9981, "div": 512, "unit": "volts" }, "name": "DC-DC voltage"}
   ]}
 ],
 "signalGroups": [

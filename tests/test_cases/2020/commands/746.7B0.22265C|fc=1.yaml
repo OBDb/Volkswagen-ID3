@@ -1,0 +1,5 @@
+command_id: 746.7B0.22265C|fc=1
+test_cases:
+- expected_values:
+    ID3_HVAC_BLOWER_I: 1
+  response: 7B00462265C04
