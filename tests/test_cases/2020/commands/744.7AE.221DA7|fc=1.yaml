@@ -10,5 +10,5 @@ test_cases:
     ID3_OBC_HIGH_V_OUTPUT: 409.2
   response: 7AE05621DA70FFC
 - expected_values:
-    ID3_OBC_HIGH_V_OUTPUT: 440.4
-  response: 7AE05621DA71134
+    ID3_OBC_HIGH_V_OUTPUT: 439.4
+  response: 7AE05621DA7112A

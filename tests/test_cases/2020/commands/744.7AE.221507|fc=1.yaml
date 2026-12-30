@@ -9,13 +9,6 @@ test_cases:
     7AE2100A5BF00A59CCC
 - expected_values:
     ID3_CHRGR_RAIL1_E: 4239.4
-    ID3_CHRGR_RAIL2_E: 4243.1
-    ID3_CHRGR_RAIL3_E: 4239.7
-  response: |-
-    7AE100C62150700A59A
-    7AE2100A5BF00A59DCC
-- expected_values:
-    ID3_CHRGR_RAIL1_E: 4239.4
     ID3_CHRGR_RAIL2_E: 4243.2
     ID3_CHRGR_RAIL3_E: 4239.7
   response: |-
@@ -28,6 +21,13 @@ test_cases:
   response: |-
     7AE100C62150700A61A
     7AE2100A64000A618CC
+- expected_values:
+    ID3_CHRGR_RAIL1_E: 4747.4
+    ID3_CHRGR_RAIL2_E: 4733.5
+    ID3_CHRGR_RAIL3_E: 4734.3
+  response: |-
+    7AE100C62150700B972
+    7AE2100B8E700B8EFCC
 - expected_values:
     ID3_CHRGR_RAIL1_E: 6472.6
     ID3_CHRGR_RAIL2_E: 6473.6

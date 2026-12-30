@@ -5,3 +5,8 @@ test_cases:
   response: |-
     7AE100962080F80A280
     7AE21AA80B7CCCCCCCC
+- expected_values:
+    ID3_CONVERTER_T_1: 16.6
+  response: |-
+    7AE100962080F80A580
+    7AE21A680A8CCCCCCCC
