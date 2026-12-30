@@ -19,5 +19,8 @@ test_cases:
     ID3_HVAUX_PWR: 1.2
   response: 17FE007605620364000C
 - expected_values:
+    ID3_HVAUX_PWR: 1.4
+  response: 17FE007605620364000E
+- expected_values:
     ID3_HVAUX_PWR: 1.5
   response: 17FE007605620364000F

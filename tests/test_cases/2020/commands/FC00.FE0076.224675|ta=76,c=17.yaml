@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     ID3_HVBAT_V_TRAC: 409.8
   response: 17FE0076056246751002
+- expected_values:
+    ID3_HVBAT_V_TRAC: 445.5
+  response: 17FE0076056246751167
