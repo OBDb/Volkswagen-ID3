@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     ID3_HVBAT_PTC_V: 14.5
   response: 17FE007B0462162191
+- expected_values:
+    ID3_HVBAT_PTC_V: 14.9
+  response: 17FE007B0462162195

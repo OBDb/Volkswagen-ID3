@@ -7,12 +7,6 @@ test_cases:
     77A100D622AB4000000
     77A212B000000000013
 - expected_values:
-    ID3_HVBAT_CSMP_AVG_INT: 41
-    ID3_RANGE_RESERVE_EST: 53
-  response: |-
-    77A100D622AB4000000
-    77A2135000000000029
-- expected_values:
     ID3_HVBAT_CSMP_AVG_INT: 25
     ID3_RANGE_RESERVE_EST: 64
   response: |-
@@ -42,6 +36,12 @@ test_cases:
   response: |-
     77A100D622AB4000000
     77A21F2000000000021
+- expected_values:
+    ID3_HVBAT_CSMP_AVG_INT: 49
+    ID3_RANGE_RESERVE_EST: 245
+  response: |-
+    77A100D622AB4000000
+    77A21F5000000000031
 - expected_values:
     ID3_HVBAT_CSMP_AVG_INT: 35
     ID3_RANGE_RESERVE_EST: 258

@@ -8,3 +8,7 @@ test_cases:
     ID3_DC_INLET_T_1: 7.3
     ID3_DC_INLET_T_2: 7.1
   response: 7AE07620300026F026D
+- expected_values:
+    ID3_DC_INLET_T_1: 9.2
+    ID3_DC_INLET_T_2: 8.9
+  response: 7AE076203000282027F
