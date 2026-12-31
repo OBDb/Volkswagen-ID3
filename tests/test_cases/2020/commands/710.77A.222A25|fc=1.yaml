@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     ID3_BAT_INTERNAL_RES_RAW: 7.8
   response: 77A04622A2527
+- expected_values:
+    ID3_BAT_INTERNAL_RES_RAW: 8.6
+  response: 77A04622A252B

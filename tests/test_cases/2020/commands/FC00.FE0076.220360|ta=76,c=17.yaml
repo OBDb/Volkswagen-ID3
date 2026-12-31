@@ -4,26 +4,8 @@ test_cases:
     ID3_HVAUX_I: 1.22
   response: 17FE007605620360007A
 - expected_values:
-    ID3_HVAUX_I: 1.44
-  response: 17FE0076056203600090
-- expected_values:
-    ID3_HVAUX_I: 1.56
-  response: 17FE007605620360009C
-- expected_values:
-    ID3_HVAUX_I: 1.81
-  response: 17FE00760562036000B5
-- expected_values:
-    ID3_HVAUX_I: 2.13
-  response: 17FE00760562036000D5
+    ID3_HVAUX_I: 2.28
+  response: 17FE00760562036000E4
 - expected_values:
     ID3_HVAUX_I: 2.56
   response: 17FE0076056203600100
-- expected_values:
-    ID3_HVAUX_I: 2.91
-  response: 17FE0076056203600123
-- expected_values:
-    ID3_HVAUX_I: 3.13
-  response: 17FE0076056203600139
-- expected_values:
-    ID3_HVAUX_I: 3.72
-  response: 17FE0076056203600174

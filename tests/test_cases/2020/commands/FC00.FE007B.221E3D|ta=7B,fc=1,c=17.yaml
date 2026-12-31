@@ -1,0 +1,7 @@
+command_id: FC00.FE007B.221E3D|ta=7B,fc=1,c=17
+test_cases:
+- expected_values:
+    ID3_HVBAT_I_DC: -3.94
+  response: |-
+    17FE007B1008621E3D000248
+    17FE007B216633AAAAAAAAAA
